@@ -58,24 +58,16 @@ L'aplicació es divideix en tres àrees:
 - El calendari es crearà amb les categories i esdeveniments per defecte del tipus seleccionat
 - Es mostrarà automàticament en la vista activa del calendari
 
-## Afegir el teu primer esdeveniment
+**Important:** Els calendaris FP i BTX inclouen categories per defecte (PAF, Festius, etc.). Els calendaris tipus "Altre" poden no tenir categories inicials.
 
-### Pas 1: Seleccionar data
-- Fes clic en qualsevol dia del calendari (vista mensual, setmanal o diària)
-- S'obrirà el modal "Nou Esdeveniment"
+## Gestionar categories (PRIMER PAS ESSENCIAL)
 
-### Pas 2: Completar informació
-1. **Títol**: Nom de l'esdeveniment (ex: "Lliurament EAC5")
-2. **Data**: Es preomple automàticament, però es pot canviar
-3. **Categoria**: Selecciona una categoria existent
-4. **Descripció**: (Opcional) Detalls adicionals
+> **⚠️ PREREQUISIT IMPORTANT:** Per crear esdeveniments necessites almenys una categoria. Sense categories, no podràs afegir esdeveniments al calendari.
 
-### Pas 3: Guardar
-- Fes clic a **"Desar Esdeveniment"**
-- L'esdeveniment apareixerà al calendari amb el color de la categoria assignada
-- Es pot editar fent doble clic sobre l'esdeveniment
-
-## Gestionar categories
+### Verificar categories existents
+1. Al panell esquerre, revisa la secció **"Categories d'Esdeveniments"**
+2. Si veus categories llistades, ja pots crear esdeveniments
+3. Si no hi ha categories o vols afegir-ne de noves, segueix els passos següents
 
 ### Crear nova categoria
 1. Al panell esquerre, a la secció "Categories d'Esdeveniments"
@@ -94,6 +86,27 @@ L'aplicació es divideix en tres àrees:
 2. S'obrirà el selector de colors
 3. Selecciona un nou color
 4. El canvi s'aplica immediatament
+
+## Afegir el teu primer esdeveniment
+
+> **✅ PREREQUISIT:** Assegura't que tens almenys una categoria creada (veure secció anterior).
+
+### Pas 1: Seleccionar data
+- Fes clic en qualsevol dia del calendari (vista mensual, setmanal o diària)
+- S'obrirà el modal "Nou Esdeveniment"
+
+### Pas 2: Completar informació
+1. **Títol**: Nom de l'esdeveniment (ex: "Lliurament EAC5")
+2. **Data**: Es preomple automàticament, però es pot canviar
+3. **Categoria**: Selecciona una categoria existent de la llista desplegable
+4. **Descripció**: (Opcional) Detalls adicionals
+
+### Pas 3: Guardar
+- Fes clic a **"Desar Esdeveniment"**
+- L'esdeveniment apareixerà al calendari amb el color de la categoria assignada
+- Es pot editar fent doble clic sobre l'esdeveniment
+
+**Si no pots seleccionar categoria:** Torna a la secció "Gestionar categories" i crea almenys una categoria primer.
 
 ## Moure esdeveniments
 
